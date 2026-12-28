@@ -1,7 +1,7 @@
 
 <div align="center">
 
-<img src="./hero.gif" width="100%" alt="Don Binoy animated character"/>
+<img src="./hero.gif" width="320" alt="Don Binoy"/>
 
 <br/>
 
