@@ -1,4 +1,4 @@
-```html
+
 <div align="center">
 
 <img src="./assets/don-hero.gif" width="100%" alt="Don Binoy"/>
